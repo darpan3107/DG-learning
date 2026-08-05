@@ -27,3 +27,14 @@ const myFunction = function(){
 }
 
 
+let userOne = {
+    name : "DG",
+    email : "dg@test.com"
+}
+
+let userTwo = userOne;
+
+userTwo.email = "dg@gmail.com";
+
+console.log(userOne);
+console.log(userTwo);
