@@ -36,7 +36,7 @@ for(let hero of heroes){
 //Arrays Method - 
 /*
 Push() : add to end
-Pop() : delete from end and return
+Pop() : delete from end and return, no need to add any parameter in it.
 toString : converts array to string
 */
 //Example - 
@@ -76,7 +76,7 @@ console.log(marvelHeroes);
 
 /*
     SHIFT Method : 
-    works similar as pop, it just de;lete the value from the start.
+    works similar as pop, it just delete the value from the start.
 */
 
 //Example -
@@ -124,3 +124,16 @@ console.log(`Splice of exiting array ${arr}, as just deleting one item from inde
 
 arr = [1,2,3,4,5,6];
 console.log(`Splice of exiting array ${arr}, as replacing 1 item with 101 from index 3 -> Deleted Values ${arr.splice(3,1,101)} and New Array : ${arr}`);
+
+
+
+let another_array = [1, 2,3, [4,5,6],7,8,[9,10,[11,12]]]  //complex scenario.. [array..inside array..]
+
+let real_another_array = another_array.flat(Infinity);
+console.log(real_another_array);  // this will give us the simplified and single array.. 
+
+let score1 = 100;
+let score2 = 200;
+let score3 = 300;
+
+console.log(Array.of(score1, score2, score3)); //return the array => [100, 200, 300]
